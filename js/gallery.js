@@ -7,8 +7,6 @@
     }
     function two(n) { return (n < 10 ? '0' : '') + n; }
 
-    var calm = matchMedia('(prefers-reduced-motion: reduce)');
-    var shelf = $('web');
     var dialog = $('detail');
     var filter = 'All';
     var opened = 0;
@@ -31,7 +29,7 @@
         plate.append(make('b', w.title), make('span', two(i + 1)), make('i', w.type));
         card.append(pic, plate);
         card.addEventListener('click', function () { open(i); });
-        $(w.kind === 'Visual design' ? 'visual' : 'web').append(card);
+        $('web').append(card);
 
         var row = make('li');
         row.dataset.kind = w.kind;
@@ -71,28 +69,8 @@
         document.querySelectorAll('[data-kind]').forEach(function (el) {
             el.hidden = kind !== 'All' && el.dataset.kind !== kind;
         });
-        document.querySelectorAll('[data-kinds]').forEach(function (el) {
-            el.hidden = kind !== 'All' && el.dataset.kinds.split(',').indexOf(kind) < 0;
-        });
-        shelf.scrollLeft = 0;
-        arrows();
+        $('web').classList.toggle('is-few', kind !== 'All');
     }
-
-    // 가로 목록 화살표
-    function arrows() {
-        var max = shelf.scrollWidth - shelf.clientWidth;
-        $('prev').disabled = shelf.scrollLeft < 4;
-        $('next').disabled = shelf.scrollLeft > max - 4;
-        document.querySelector('.arrows').hidden = max < 4;
-    }
-    function move(step) {
-        var card = shelf.querySelector('.card:not([hidden])');
-        shelf.scrollBy({ left: step * (card.offsetWidth + 12), behavior: calm.matches ? 'auto' : 'smooth' });
-    }
-    $('prev').addEventListener('click', function () { move(-1); });
-    $('next').addEventListener('click', function () { move(1); });
-    shelf.addEventListener('scroll', arrows, { passive: true });
-    window.addEventListener('resize', arrows);
 
     // 상세 창
     function visible() {

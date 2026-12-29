@@ -84,26 +84,14 @@ h1 text { font: 500 262px "Playfair Display", "Times New Roman", serif; fill: va
 main > section { padding: 24px 0 36px; }
 main > section + section { border-top: 1px solid var(--rule); }
 .title { display: flex; justify-content: space-between; align-items: center; min-height: 44px; margin-bottom: 12px; padding-right: var(--pad); }
-.arrows { display: flex; }
-.arrows button { width: 44px; height: 44px; text-align: center; font-size: 20px; }
-.arrows button:hover:not(:disabled) { background: var(--plate); }
-.arrows button:disabled { opacity: .3; cursor: default; }
 
 /* 작업 카드 -------------------------------------------------------------- */
-.shelf {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: calc((100% - 24px) / 3.35);
-    gap: 12px;
-    padding-right: var(--pad);
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-}
-.shelf::-webkit-scrollbar { display: none; }
-.shelf .card { scroll-snap-align: start; }
-
-.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; padding-right: var(--pad); }
+/* 위에 3개, 아래에 2개. 필터로 고르면 한 줄에 2개 */
+.grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; padding-right: var(--pad); }
+.grid .card { grid-column: span 2; }
+.grid .card:nth-child(n+4), .is-few .card { grid-column: span 3; }
+.grid .card:nth-child(n+4) .pic { aspect-ratio: 3 / 2; }
+.is-few .card .pic { aspect-ratio: 1 !important; }
 
 .card { display: block; background: var(--plate); border-radius: 4px; overflow: hidden; }
 .card:focus-visible { outline-offset: -3px; }
@@ -195,15 +183,16 @@ dt { color: var(--soft); }
     .side li { flex: none; }
     .side li button { gap: 10px; min-height: 44px; padding: 0 14px; border: 0; border-radius: 4px; background: var(--plate); }
     main > section { padding-left: var(--pad); scroll-margin-top: 64px; }
-    .shelf { grid-auto-columns: 40%; }
 }
 
 /* 모바일 ---------------------------------------------------------------- */
 @media (max-width: 640px) {
     h1 svg { margin-bottom: -2vw; }
     main > section { padding-top: 16px; padding-bottom: 28px; }
-    .shelf { grid-auto-columns: 74%; }
-    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .grid { gap: 8px; }
+    .grid .card { grid-column: span 3; }
+    .grid .card:first-child { grid-column: 1 / -1; }
+    .grid .card:nth-child(n+4) .pic { aspect-ratio: 1; }
     .grid .plate { padding: 8px 10px 10px; }
     .grid .plate b { font-size: 17px; }
     .grid .plate i { font-size: 15px; grid-column: 1 / -1; }

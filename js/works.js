@@ -1,5 +1,5 @@
 // 작업 목록. 작업을 추가하려면 { } 묶음을 하나 복사해 내용을 바꾸면 화면, 필터, 목록에 자동으로 나옵니다.
-// kind: Project / Redesign / Web design / Visual design
+// kind: Project / Redesign / Web design
 // image: 정사각형 대표 이미지, detail: 눌렀을 때 보이는 이미지(없으면 image 사용)
 var WORKS = [
     {
@@ -35,41 +35,5 @@ var WORKS = [
         date: '2022', people: '1명', role: '기획 100% / 디자인 100%',
         text: 'IBC펜션 웹 사이트 디자인입니다.',
         links: [['Design', 'https://minsea1256.github.io/sub_main02/'], ['Original', 'http://www.w-ibc.com/']]
-    },
-    {
-        title: '배감주', type: 'Package, Logo', kind: 'Visual design', image: 'img/work_baegamju.jpg',
-        date: '2020', people: '1명', role: '기획 100% / 디자인 100%',
-        text: '담금주 배감주의 패키지와 로고 디자인입니다. 전통적인 느낌을 주기 위해 캘리그라피와 수채화 느낌의 배 일러스트를 사용했습니다.',
-        links: [['Design', 'https://minsea1256.github.io/sub_main04/']]
-    },
-    {
-        title: 'Giraffe', type: 'Clock illustration', kind: 'Visual design', image: 'img/work_clock.jpg',
-        date: '2020.08', people: '1명', tool: 'Ai',
-        text: '동물을 일러스트로 사실적으로 작업해서 시계나 물건에 조합하여 만든 작품입니다.',
-        links: [['Design', 'https://minsea1256.github.io/sub_main04/']]
-    },
-    {
-        title: 'Animal case', type: 'Illustration', kind: 'Visual design', image: 'img/work_case.jpg',
-        date: '2020.08', people: '1명', tool: 'Ai',
-        text: '코끼리, 펭귄, 사슴 일러스트를 휴대폰 케이스에 조합한 작품입니다.',
-        links: [['Design', 'https://minsea1256.github.io/sub_main04/']]
-    },
-    {
-        title: 'Shape of Water', type: 'Movie poster', kind: 'Visual design', image: 'img/work_water.jpg',
-        date: '2020.09 ~ 2020.10', people: '1명', tool: 'Ai',
-        text: '‘셰이프 오브 워터’는 괴물과 인간의 러브스토리를 담고 있는 영화입니다. 포스터를 보고 한눈에 무슨 영화인지 전달되도록 만들었습니다.',
-        links: [['Design', 'https://minsea1256.github.io/sub_main04/']]
-    },
-    {
-        title: 'Sherlock Holmes', type: 'Ambiguous image poster', kind: 'Visual design', image: 'img/work_sherlock.jpg',
-        date: '2020.11 ~ 2020.12', people: '1명', tool: 'Ai',
-        text: '두 가지 이상의 의미로 해석될 수 있는 중의적 이미지 포스터입니다. 물음표에서 시작한 브레인스토밍으로 셜록 홈스를 선택했습니다.',
-        links: [['Design', 'https://minsea1256.github.io/sub_main04/']]
-    },
-    {
-        title: 'Oasis', type: 'Flat design', kind: 'Visual design', image: 'img/work_oasis.jpg',
-        date: '2020.08 ~ 2020.09', people: '1명', tool: 'Ai',
-        text: '플랫디자인을 이용하여 오아시스와 연관이 있는 이모티콘을 만들어 완성한 작품입니다.',
-        links: [['Design', 'https://minsea1256.github.io/sub_main04/']]
     }
 ];
