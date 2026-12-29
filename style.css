@@ -1,12 +1,17 @@
 /* 기본 ---------------------------------------------------------------- */
 :root {
     color-scheme: light;
-    --back: #a9b5a2;   /* 제목 뒤 바탕 */
-    --page: #c6cfbf;   /* 작업 영역 바탕 */
-    --plate: #eceee5;  /* 카드 이름표 */
-    --ink: #1a1e19;
-    --soft: #4e574b;
-    --rule: rgb(26 30 25 / .28);
+    --yellow: #f5efc6;  /* Transparent Yellow */
+    --red: #4d0e12;     /* Sceptre Red */
+    --blue: #a5bcd6;    /* Cerulean Blue */
+    --soil: #4a2e27;    /* Potting Soil */
+    --java: #231815;    /* Java Brown */
+    --back: var(--red);      /* 맨 위 제목 바탕 */
+    --page: var(--blue);     /* 작업 영역 바탕 */
+    --plate: var(--yellow);  /* 카드 이름표, 상세 창 */
+    --ink: var(--java);      /* 글자 */
+    --soft: var(--soil);     /* 보조 글자 */
+    --rule: rgb(35 24 21 / .3);
     --pad: clamp(16px, 1.7vw, 28px);
     --mono: "IBM Plex Mono", "IBM Plex Sans KR", monospace;
     --serif: Newsreader, "Noto Serif KR", serif;
@@ -33,21 +38,22 @@ button { font: inherit; color: inherit; background: none; border: 0; text-align:
 h2 { font: 400 clamp(24px, 2vw, 32px)/1.2 var(--serif); letter-spacing: -0.01em; }
 
 /* 맨 위 제목 ------------------------------------------------------------- */
-.top { padding: 0 var(--pad); background: var(--back); overflow: hidden; }
+.top { padding: 0 var(--pad); background: var(--back); color: var(--yellow); overflow: hidden; }
+.top :focus-visible { outline-color: var(--yellow); }
 .line {
     display: grid;
     grid-template-columns: 200px 1fr 1fr auto;
     gap: 0 24px;
     align-items: center;
     min-height: 56px;
-    border-bottom: 1px solid var(--ink);
+    border-bottom: 1px solid rgb(245 239 198 / .45);
     font: 400 14px/1.4 var(--mono);
 }
-.line img { width: 40px; height: auto; }
+.line img { width: 40px; height: auto; filter: invert(1); }
 .git { display: flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
 h1 { padding: clamp(14px, 1.6vw, 28px) 0 0; }
 h1 svg { width: 100%; height: auto; margin-bottom: -1.4vw; overflow: visible; }
-h1 text { font: 500 262px "Playfair Display", "Times New Roman", serif; fill: var(--ink); }
+h1 text { font: 500 262px "Playfair Display", "Times New Roman", serif; fill: var(--yellow); }
 
 /* 본문 틀 --------------------------------------------------------------- */
 .page {
@@ -73,7 +79,7 @@ h1 text { font: 500 262px "Playfair Display", "Times New Roman", serif; fill: va
     white-space: nowrap;
 }
 .side li button:hover { background: var(--plate); }
-.side li button[aria-pressed="true"] { background: var(--ink); color: var(--plate); }
+.side li button[aria-pressed="true"] { background: var(--red); color: var(--plate); }
 
 main > section { padding: 24px 0 36px; }
 main > section + section { border-top: 1px solid var(--rule); }
@@ -123,7 +129,7 @@ main > section + section { border-top: 1px solid var(--rule); }
     border-top: 1px solid var(--rule);
     font: 400 14px/1.35 var(--mono);
 }
-#index button:hover { background: var(--ink); color: var(--plate); }
+#index button:hover { background: var(--red); color: var(--plate); }
 #index b { font: 500 17px/1.35 var(--serif); }
 
 /* 작업 상세 창 ------------------------------------------------------------ */
@@ -138,7 +144,7 @@ dialog {
     overflow: auto;
     overscroll-behavior: contain;
 }
-dialog::backdrop { background: rgb(26 30 25 / .55); }
+dialog::backdrop { background: rgb(35 24 21 / .7); }
 .detail_bar {
     position: sticky;
     top: 0;
@@ -153,7 +159,7 @@ dialog::backdrop { background: rgb(26 30 25 / .55); }
 }
 .detail_bar span { margin-right: auto; }
 .detail_bar button { min-height: 44px; padding: 0 12px; }
-@media (hover: hover) { .detail_bar button:hover { background: var(--ink); color: var(--plate); } }
+@media (hover: hover) { .detail_bar button:hover { background: var(--red); color: var(--plate); } }
 .detail_body { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); }
 .detail_img { display: grid; place-items: center; background: var(--page); min-height: min(600px, 70vh); }
 .detail_img img { width: 100%; height: 100%; max-height: 78vh; object-fit: cover; }
@@ -175,7 +181,7 @@ dt { color: var(--soft); }
     font: 400 14px/1.4 var(--mono);
     text-decoration: none;
 }
-.links a:first-child, .links a:hover { background: var(--ink); color: var(--plate); }
+.links a:first-child, .links a:hover { background: var(--red); border-color: var(--red); color: var(--plate); }
 
 /* 태블릿 이하: 필터가 위쪽 가로 줄로 -------------------------------------------- */
 @media (max-width: 1024px) {
