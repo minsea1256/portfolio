@@ -16,29 +16,27 @@
 <body>
     <!-- 인트로 -->
     <section class="stage intro" id="sub01_s1">
-        <div class="panel">
-            <header class="bar">
+        <header class="bar">
                 <a class="logo" href="#sub01_s1"><img src="img/logo.png" width="60" height="35" alt="">Kwon Minseo</a>
                 <nav aria-label="메뉴">
                     <ul><li><a href="#sub01_s1" aria-current="true">Intro</a></li><li><a href="#sub01_s2">Projects</a></li><li><a href="#sub01_s3">Redesign</a></li></ul>
                 </nav>
                 <a class="pill" href="https://github.com/minsea1256" target="_blank" rel="noopener">GitHub</a>
             </header>
-            <div class="intro_head">
-                <h1>Kwon Minseo<br>Portfolio</h1>
-                <p class="links"><a href="#sub01_s2">Projects <span aria-hidden="true">↓</span></a></p>
+        <div class="intro_text">
+            <h1>Kwon<br>Minseo</h1>
+            <div>
+                <p>웹 디자인과 리디자인,<br>시각 디자인 작업을 모았습니다.</p>
+                <a class="more" href="#sub01_s2">Projects <span aria-hidden="true">↓</span></a>
             </div>
-            <picture>
-                <source media="(max-aspect-ratio: 1/1)" srcset="img/main_media_img.png">
-                <img src="img/main_img.png" width="1920" height="980" alt="블라인드 틈으로 밖을 보는 인물 사진과 도형 그래픽">
-            </picture>
         </div>
+        <!-- 메인 사진: 준비한 사진을 img/main_temp.jpg 와 같은 이름으로 바꿔 넣으면 됩니다 (세로 사진 권장) -->
+        <img class="intro_photo" src="img/main_temp.jpg" width="1000" height="1400" alt="나무 상자 두 개가 놓인 흑백 스튜디오">
     </section>
 
     <!-- 작업 갤러리: 작업을 추가할 때는 head, tile, foot 을 같은 순서로 하나씩 넣습니다 -->
-    <section class="stage works hanjan" id="sub01_s2" aria-label="작업 갤러리">
+    <section class="stage works" id="sub01_s2" aria-label="작업 갤러리">
         <span id="sub01_s3"></span>
-        <div class="panel">
             <header class="bar">
                 <a class="logo" href="#sub01_s1"><img src="img/logo.png" width="60" height="35" alt="">Kwon Minseo</a>
                 <nav aria-label="메뉴">
@@ -138,22 +136,22 @@
             <div class="rail">
                 <div class="track" role="group" aria-label="작업 목록">
                     <button type="button" class="tile hanjan is-on" aria-pressed="true" aria-label="한잔 보기">
-                        <img src="img/redeing06.png" width="1000" height="657" alt="한잔 쇼핑몰의 PC, 노트북, 모바일 화면" draggable="false">
+                        <img src="img/work_hanjan.jpg" alt="한잔 쇼핑몰 메인 화면의 술병 이미지" draggable="false">
                     </button>
                     <button type="button" class="tile pixel" aria-pressed="false" aria-label="Pixel Forest 보기">
-                        <img src="img/redeing05.png" width="1000" height="657" alt="Pixel Forest 투두리스트 화면" draggable="false">
+                        <img src="img/work_pixel.jpg" alt="Pixel Forest의 픽셀 캐릭터" draggable="false">
                     </button>
                     <button type="button" class="tile cgv" aria-pressed="false" aria-label="CGV 보기">
-                        <img src="img/redeing07.png" width="1000" height="657" alt="CGV 리디자인 PC 화면" draggable="false">
+                        <img src="img/work_cgv.jpg" alt="CGV 리디자인에 쓰인 영화 포스터" draggable="false">
                     </button>
                     <button type="button" class="tile sanhaedeul" aria-pressed="false" aria-label="산해들 보기">
-                        <img src="img/redeing01.png" width="1000" height="657" alt="산해들 리뉴얼 PC, 노트북 화면" draggable="false">
+                        <img src="img/work_sanhaedeul.jpg" alt="산해들 메인 화면의 음식 이미지" draggable="false">
                     </button>
                     <button type="button" class="tile ibc" aria-pressed="false" aria-label="IBC펜션 보기">
-                        <img src="img/redeing03.png" width="1000" height="657" alt="IBC펜션 PC, 노트북 화면" draggable="false">
+                        <img src="img/work_ibc.jpg" alt="IBC펜션 메인 화면의 풍경 이미지" draggable="false">
                     </button>
                     <button type="button" class="tile visual" aria-pressed="false" aria-label="시각 디자인 보기">
-                        <img src="img/redeing04.png" width="1000" height="657" alt="시각 디자인 작업의 PC, 노트북, 모바일 화면" draggable="false">
+                        <img src="img/work_visual.jpg" alt="배감주 패키지 디자인" draggable="false">
                     </button>
                 </div>
                 <span class="drag" aria-hidden="true">DRAG</span>
@@ -190,7 +188,6 @@
                     <button type="button" id="next" aria-label="다음 작업">→</button>
                 </div>
             </div>
-        </div>
     </section>
 
     <script src="js/gallery.js"></script>

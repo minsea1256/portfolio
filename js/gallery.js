@@ -9,7 +9,6 @@
     var navs = Array.from(stage.querySelectorAll('.bar li a'));
     var prev = document.getElementById('prev');
     var next = document.getElementById('next');
-    var colors = ['hanjan', 'pixel', 'cgv', 'sanhaedeul', 'ibc', 'visual'];
     var REDESIGN = 2; // Redesign 메뉴가 여는 작업 (CGV)
     var last = tiles.length - 1;
     var current = 0;
@@ -25,8 +24,6 @@
             list.forEach(function (el, n) { el.classList.toggle('is-on', n === i); });
         });
         tiles.forEach(function (el, n) { el.setAttribute('aria-pressed', n === i); });
-        stage.classList.remove.apply(stage.classList, colors);
-        stage.classList.add(colors[i]);
         prev.disabled = i === 0;
         next.disabled = i === last;
         navs.forEach(function (a) {
