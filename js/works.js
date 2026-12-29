@@ -1,39 +1,45 @@
 // 작업 목록. 작업을 추가하려면 { } 묶음을 하나 복사해 내용을 바꾸면 화면, 필터, 목록에 자동으로 나옵니다.
 // kind: Project / Redesign / Web design
-// image: 정사각형 대표 이미지, detail: 눌렀을 때 보이는 이미지(없으면 image 사용)
+// image: 정사각형 대표 이미지, detail: 눌렀을 때 보이는 홈페이지 메인 화면
+// text: 설명, pages: 주요 화면
 var WORKS = [
     {
-        title: '한잔', type: 'Mini shopping mall', kind: 'Project', image: 'img/work_hanjan.jpg', detail: 'img/redeing06.png',
+        title: '한잔', type: 'Mini shopping mall', kind: 'Project', image: 'img/work_hanjan.jpg', detail: 'img/main_hanjan.jpg',
         date: '2024.06.03 ~ 2024.07.17', people: '4명', role: '기획 100% / 디자인 100%',
         tool: 'html/css, JavaScript, mysql, vue3, Laravel, figma, jira, git',
-        text: '전통주를 소개하기 위해 제작한 반응형 미니쇼핑몰입니다. 프로젝트 진행 중의 개인 정리와 한잔에 대한 상세한 설명은 노션에 있습니다. 사이트는 고급 > 안전하지 않음을 클릭하시면 보실 수 있습니다.',
-        links: [['Design', 'https://112.222.157.156:6425/'], ['Notion', 'https://invited-eucalyptus-704.notion.site/b291f725a0d64774a9b684b1b0a96bad?pvs=4']]
+        text: '전통주를 소개하기 위해 제작한 반응형 미니쇼핑몰입니다. 큰 상품 사진 슬라이드로 시작해 전통주 이야기, 계절별 추천 술, 후기로 이어지고, 탁주와 과실주, 증류주, 약·청주로 나누어 술을 찾아볼 수 있습니다. 다크 모드도 지원합니다. 프로젝트 진행 중의 개인 정리와 상세한 설명은 노션에 있습니다.',
+        pages: '메인, 상품 목록과 검색, 상품 상세, 장바구니, 주문, 회원, 후기, 문의, 관리자',
+        links: [['Design', 'https://minsea1256.github.io/portfolio/hanjan/'], ['Notion', 'https://invited-eucalyptus-704.notion.site/b291f725a0d64774a9b684b1b0a96bad?pvs=4']]
     },
     {
-        title: 'Pixel Forest', type: 'Todo list', kind: 'Project', image: 'img/work_pixel.jpg', detail: 'img/redeing05.png',
+        title: 'Pixel Forest', type: 'Todo list', kind: 'Project', image: 'img/work_pixel.jpg', detail: 'img/main_pixel.jpg',
         date: '2024.04.03 ~ 2024.04.18', people: '3명', role: '기획 100% / 디자인 100%',
         tool: 'html/css, php, mysql, figma, jira, git',
-        text: '픽셀 컨셉의 todo list입니다. 노션에는 todo list 회의자료를 정리했습니다.',
-        links: [['Design', 'http://112.222.157.156:6421/login.php'], ['Notion', 'https://www.notion.so/d433f0c21f1442bca83d768837f87539?v=728b4b2894a94eae90f8a1c2d773a893']]
+        text: '픽셀 컨셉의 todo list입니다. 숲을 배경으로 창 하나를 띄운 화면에서 달력의 날짜를 눌러 할 일을 적고 완료 표시를 합니다. 오늘, 이번 주, 이번 달에 얼마나 끝냈는지 막대로 보여 주고, 픽셀 캐릭터 4종 중에서 하나를 고를 수 있습니다. 노션에는 todo list 회의자료를 정리했습니다.',
+        pages: '로그인, 메인 달력, 하루 목록, 작성, 상세, 수정, 삭제',
+        links: [['Design', 'https://minsea1256.github.io/portfolio/pixel-forest/'], ['Notion', 'https://www.notion.so/d433f0c21f1442bca83d768837f87539?v=728b4b2894a94eae90f8a1c2d773a893']]
     },
     {
-        title: 'CGV', type: 'Redesign', kind: 'Redesign', image: 'img/work_cgv.jpg', detail: 'img/redeing07.png',
+        title: 'CGV', type: 'Redesign', kind: 'Redesign', image: 'img/work_cgv.jpg', detail: 'img/main_cgv.jpg',
         date: '2024.08.05 ~ 2024.08.16', people: '1명', role: '기획 100% / 디자인 100%',
         tool: 'html/css, JavaScript, figma, git',
-        text: '기존 디자인에서 제 스타일로 리디자인을 했습니다.',
+        text: '기존 CGV 홈페이지를 제 스타일로 리디자인했습니다. 첫 화면에 영화 예고편을 크게 깔고 줄거리와 예매 버튼을 그 위에 올렸으며, 바로 아래에서 상영작 포스터를 넘겨 볼 수 있습니다. 짙은 남색 바탕에 CGV의 빨강을 버튼 색으로 썼습니다.',
+        pages: '예고편과 상영작, 이벤트, 특별관, 패키지와 관람권, 공지사항과 고객센터',
         links: [['Design', 'https://minsea1256.github.io/re-design-cgv/'], ['Original', 'https://www.cgv.co.kr/']]
     },
     {
-        title: '산해들', type: 'Web redesign', kind: 'Redesign', image: 'img/work_sanhaedeul.jpg', detail: 'img/redeing01.png',
+        title: '산해들', type: 'Web redesign', kind: 'Redesign', image: 'img/work_sanhaedeul.jpg', detail: 'img/main_sanhaedeul.jpg',
         date: '2024.05.14 ~ 2024.05.20', people: '1명', role: '기획 100% / 디자인 100%',
         tool: 'html/css, Photoshop, git',
-        text: '산해들 웹 사이트 리뉴얼 디자인입니다.',
+        text: '육수와 소스를 만드는 산해들 웹 사이트의 리뉴얼 디자인입니다. 첫 화면에 음식 사진을 크게 넣고, 소스는 영업용과 가정용으로 나누어 용도별로 고르게 했습니다. 흰 바탕에 로고의 초록과 주황을 버튼 색으로 썼습니다.',
+        pages: '메인, 영업용 소스, 가정용 소스, 주요 사업 분야, 온라인 개설 문의',
         links: [['Design', 'https://minsea1256.github.io/sandeulhae/'], ['Original', 'http://www.shdfood.co.kr/']]
     },
     {
-        title: 'IBC펜션', type: 'Web design', kind: 'Web design', image: 'img/work_ibc.jpg', detail: 'img/redeing03.png',
+        title: 'IBC펜션', type: 'Web design', kind: 'Web design', image: 'img/work_ibc.jpg', detail: 'img/main_ibc.jpg',
         date: '2022', people: '1명', role: '기획 100% / 디자인 100%',
-        text: 'IBC펜션 웹 사이트 디자인입니다.',
+        text: '자연에서 쉴 수 있는 컨셉으로 만든 IBC펜션 웹 사이트 디자인입니다. 심플, 깔끔, 통일성을 키워드로 잡고 파란색을 포인트로 썼습니다. 예약하기 쉽도록 메인 사진 바로 아래에 예약 칸을 두었습니다.',
+        pages: '메인과 예약, 객실, 펜션 소개, 주변 여행지, 공지사항',
         links: [['Design', 'https://minsea1256.github.io/sub_main02/'], ['Original', 'http://www.w-ibc.com/']]
     }
 ];

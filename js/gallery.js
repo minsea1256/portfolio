@@ -86,10 +86,9 @@
         $('detail_type').textContent = w.type;
         $('detail_desc').textContent = w.text;
         $('detail_img').src = w.detail || w.image;
-        $('detail_img').alt = w.title + ' 작업 이미지';
-        $('detail_img').parentNode.classList.toggle('is-mock', !!w.detail);
+        $('detail_img').alt = w.title + ' 홈페이지 메인 화면';
         $('detail_info').replaceChildren.apply($('detail_info'), [
-            ['작업 기간', w.date], ['작업 인원', w.people], ['참여', w.role], ['사용 툴', w.tool]
+            ['주요 화면', w.pages], ['작업 기간', w.date], ['작업 인원', w.people], ['참여', w.role], ['사용 툴', w.tool]
         ].filter(function (r) { return r[1]; }).map(function (r) {
             var div = make('div');
             div.append(make('dt', r[0]), make('dd', r[1]));
