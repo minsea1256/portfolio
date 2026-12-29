@@ -1,291 +1,198 @@
 <!DOCTYPE html>
-
 <html lang="ko">
 <head>
     <meta charset="utf-8">
     <meta name="format-detection" content="telephone=no,address=no,email=no">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>권민서포트폴리오</title>
-
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <meta name="claude:search" content="웹 디자인 작업 6개를 가로로 밀어 보는 갤러리형 포트폴리오. 작업을 고르면 제목, 작업 정보, 설명과 링크가 바뀐다.">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
-
-    <script type="text/javascript" src="https://code.jquery.com/jquery.min.js"></script>
-    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
-    <script type="text/javascript" src="js/jquery.fullpage.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/prefixfree/1.0.7/prefixfree.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- 주석 ----------------------------------------------------------------------->
-
-    <div id="wrap">
-
-        <div class="full_page sub01">
-
-            <div id="pagepiling">
-
-                <div class="section sub01_s1" data-section-name="sub01_s1">
-                    <div class="box01">
-                        <img src="img/logo.png" class="box01_img" alt="logo">
-                        <ul class="box01_text">
-                            <li>Kwon Minseo</li>
-                            <li class="box01_title">portfolio</li>
-                        </ul>
-                    </div>
-                    <a href="#sub01_s2" class="scroll_down"></a>
-                </div>
-
-                <div class="section sub01_s2" data-section-name="sub01_s2">
-                    <div class="swiper mySwiper swiper-h">
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <!-- <div class="swiper-button-prev"></div> -->
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <P class="sub01_img"><img src="img/redeing06.png" alt="한잔"></P>
-                                <div class="box_display">
-                                    <div class="box02">
-                                        <ul class="box02_text">
-                                            <li class="text_title">Mini<br>shopping<br>mall</li>
-                                            <li class="text_sub">한잔</li>
-                                            <li class="box02_content">반응형웹</li>
-                                            <li class="box02_content">Participation 기획100% / 디자인 100%</li>
-                                            <li class="box02_content">전통주를 소개하기 위한 미니쇼핑몰 제작했습니다</li>
-                                            <li class="box02_content"><span>작업인원</span> 4명</li>
-                                            <li class="box02_content"><span>사용 툴</span> <br> html/css, JavaScript, mysql, <br> vue3, Laravel, figma, jira, git</li>
-                                            <li class="box02_content">2024.06.03 ~ 2024.07.17</li>
-                                            <li class="gongbaeg"></li>
-                                            <li class="box02_content">고급 > 안전하지 않음 클릭하시면 <br>사이트 보실 수 있습니다.</li>
-                                            <li class="box02_content">프로젝트 진행 중 개인정리 와 한잔에 대한 <br>상세한 설명과 자료가 있습니다.</li>
-                                        </ul>
-                                        <div class="box02_button">
-                                            <a href="https://112.222.157.156:6425/" target="_blank">Design</a>
-                                            <a href="https://invited-eucalyptus-704.notion.site/b291f725a0d64774a9b684b1b0a96bad?pvs=4" target="_blank">Notion</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <P class="sub01_img"><img src="img/redeing05.png" alt="pixelforest"></P>
-                                <div class="box_display">
-                                    <div class="box02">
-                                        <ul class="box02_text">
-                                            <li class="text_title">Todo<br>List</li>
-                                            <li class="text_sub">PIXEL FOREST</li>
-                                            <li class="box02_content">Participation 기획100% / 디자인 100%</li>
-                                            <li class="box02_content">픽셀컨셉 todo list 입니다.</li>
-                                            <li class="box02_content"><span>작업인원</span> 3명</li>
-                                            <li class="box02_content"><span>사용 툴</span><br> html/css, php, mysql, figma, jira, git</li>
-                                            <li class="box02_content">2024.04.03 ~ 2024.04.18</li>
-                                            <br>
-                                            <li class="box02_content">노션에는 todo list 회의자료를 정리했습니다.</li>
-                                        </ul>
-                                        <div class="box02_button">
-                                            <a href="http://112.222.157.156:6421/login.php" target="_blank">Design</a>
-                                            <a href="https://www.notion.so/d433f0c21f1442bca83d768837f87539?v=728b4b2894a94eae90f8a1c2d773a893" target="_blank">Notion</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <div class="swiper mySwiper2 swiper-v">
-                                    <div class="swiper-wrapper">
-                                        <div class="swiper-slide">Vertical Slide 1</div>
-                                        <div class="swiper-slide">Vertical Slide 2</div>
-                                        <div class="swiper-slide">Vertical Slide 3</div>
-                                        <div class="swiper-slide">Vertical Slide 4</div>
-                                        <div class="swiper-slide">Vertical Slide 5</div>
-                                    </div>
-                                    <div class="swiper-pagination"></div>
-                                </div>
-                            </div> -->
-                        </div>
-                    </div>
-                    <a href="#sub01_s3" class="scroll_down"></a>
-                </div>
-
-                <div class="section sub01_s2" data-section-name="sub01_s3">
-                    <div class="swiper mySwiper2 swiper-h">
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <!-- <div class="swiper-button-prev"></div> -->
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <P class="sub01_img"><img src="img/redeing07.png" alt="한잔"></P>
-                                <div class="box_display">
-                                    <div class="box02">
-                                        <ul class="box02_text">
-                                            <li class="text_title">Re<br>design</li>
-                                            <li class="text_sub">CGV</li>
-                                            <li class="box02_content">Participation 기획100% / 디자인 100%</li>
-                                            <li class="box02_content">기존 디자인에서 제 스타일로 리디자인을 했습니다.</li>
-                                            <li class="box02_content"><span>작업인원</span> 1명</li>
-                                            <li class="box02_content"><span>사용 툴</span> <br> html/css, JavaScript, figma, git</li>
-                                            <li class="box02_content">2024.08.05 ~ 2024.08.16</li>
-                                        </ul>
-                                        <div class="box02_button">
-                                            <a href="https://minsea1256.github.io/re-design-cgv/" target="_blank">Design</a>
-                                            <a href="https://www.cgv.co.kr/" target="_blank">original</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <P class="sub01_img"><img src="img/redeing01.png" alt="산해들"></P>
-                                <div class="box_display">
-                                    <div class="box02">
-                                        <ul class="box02_text">
-                                            <li class="text_title">web<br>redesign</li>
-                                            <li class="text_sub">Brand 산해들</li>
-                                            <li class="box02_content">Participation 기획100% / 디자인 100%</li>
-                                            <li class="box02_content">Project 웹 사이트 리뉴얼 디자인</li>
-                                            <li class="box02_content"><span>작업인원</span> 1명</li>
-                                            <li class="box02_content"><span>사용 툴</span> <br> html/css, Photoshop, git</li>
-                                            <li class="box02_content">2024.05.14 ~ 2024.05.20</li>
-                                        </ul>
-                                        <div class="box02_button">
-                                            <a href="https://minsea1256.github.io/sandeulhae/" target="_blank">Design</a>
-                                            <a href="http://www.shdfood.co.kr/" target="_blank">Original</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="sub01_img"><img src="img/redeing02.png" alt="전주세계소리축제"></P>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <div class="box02">
-                                    <ul class="box02_text">
-                                        <li class="text_title">web<br>redesign</li>
-                                        <li>Brand 전주세계소리축제</li>
-                                        <li>Participation 기획100% / 디자인 100%</li>
-                                        <li>Project 웹 사이트 리뉴얼 디자인</li>
-                                        <li>Date 2021</li>
-                                    </ul>
-
-                                    <div class="box02_button">
-                                        <P class="box02_button01"><a href="https://www.sorifestival.com/" target="_blank">Original</a></P>
-                                        <p class="box02_button02"><a href="https://minsea1256.github.io/sub_main03/" target="_blank">Design</a></p>
-                                    </div>
-                                </div>
-                            </div> -->
-                            <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <P class="sub01_img"><img src="img/redeing03.png" alt="IBC펜션"></P>
-                                <div class="box_display">
-                                    <div class="box02">
-                                        <ul class="box02_text">
-                                            <li class="text_title">web<br>design</li>
-                                            <li class="text_sub">Brand IBC펜션</li>
-                                            <li class="box02_content">Participation 기획100% / 디자인 100%</li>
-                                            <li class="box02_content">Project 웹 사이트 디자인</li>
-                                            <li class="box02_content"><span>작업인원</span> 1명</li>
-                                            <li class="box02_content">Date 2022</li>
-                                        </ul>
-                                        <div class="box02_button">
-                                            <a href="https://minsea1256.github.io/sub_main02/" target="_blank">Design</a>
-                                            <a href="http://www.w-ibc.com/" target="_blank">Original</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <P class="box02_img"><img src="img/logo_01.png" alt="logo"></P>
-                                <P class="sub01_img"><img src="img/redeing04.png" alt=""></P>
-                                <div class="box_display">
-                                    <div class="box02">
-                                        <ul class="box02_text">
-                                            <li class="text_title">visual<br>design</li>
-                                            <li class="text_sub">Brand  시각 디자인</li>
-                                            <li class="box02_content">Participation 기획100% / 디자인 100%</li>
-                                            <li class="box02_content">Project 디자인</li>
-                                            <li class="box02_content"><span>작업인원</span> 1명</li>
-                                            <li class="box02_content">Date 2020</li>
-                                        </ul>
-                                        <div class="box02_button"><div class="swiper-pagination"></div>
-                                            <a href="https://minsea1256.github.io/sub_main04/" target="_blank">Design</a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <!-- <div class="swiper-slide">
-                                <div class="swiper-pagination"></div>
-                                <div class="swiper-button-prev"></div>
-                                <div class="swiper-scrollbar"></div>
-                                <div class="swiper mySwiper2 swiper-v">
-                                    <div class="swiper-wrapper">
-                                        <div class="swiper-slide">Vertical Slide 1</div>
-                                        <div class="swiper-slide">Vertical Slide 2</div>
-                                        <div class="swiper-slide">Vertical Slide 3</div>
-                                        <div class="swiper-slide">Vertical Slide 4</div>
-                                        <div class="swiper-slide">Vertical Slide 5</div>
-                                    </div>
-                                    <div class="swiper-pagination"></div>
-                                </div>
-                            </div> -->
-                        </div>
-                    </div>
-                </div>
-                
-
+    <!-- 인트로 -->
+    <section class="stage intro" id="sub01_s1">
+        <div class="panel">
+            <header class="bar">
+                <a class="logo" href="#sub01_s1"><img src="img/logo.png" width="60" height="35" alt="">Kwon Minseo</a>
+                <nav aria-label="메뉴">
+                    <ul><li><a href="#sub01_s1" aria-current="true">Intro</a></li><li><a href="#sub01_s2">Projects</a></li><li><a href="#sub01_s3">Redesign</a></li></ul>
+                </nav>
+                <a class="pill" href="https://github.com/minsea1256" target="_blank" rel="noopener">GitHub</a>
+            </header>
+            <div class="intro_head">
+                <h1>Kwon Minseo<br>Portfolio</h1>
+                <p class="links"><a href="#sub01_s2">Projects <span aria-hidden="true">↓</span></a></p>
             </div>
-
+            <picture>
+                <source media="(max-aspect-ratio: 1/1)" srcset="img/main_media_img.png">
+                <img src="img/main_img.png" width="1920" height="980" alt="블라인드 틈으로 밖을 보는 인물 사진과 도형 그래픽">
+            </picture>
         </div>
-        <div class="pagination">
+    </section>
+
+    <!-- 작업 갤러리: 작업을 추가할 때는 head, tile, foot 을 같은 순서로 하나씩 넣습니다 -->
+    <section class="stage works hanjan" id="sub01_s2" aria-label="작업 갤러리">
+        <span id="sub01_s3"></span>
+        <div class="panel">
+            <header class="bar">
+                <a class="logo" href="#sub01_s1"><img src="img/logo.png" width="60" height="35" alt="">Kwon Minseo</a>
+                <nav aria-label="메뉴">
+                    <ul><li><a href="#sub01_s1">Intro</a></li><li><a href="#sub01_s2" aria-current="true">Projects</a></li><li><a href="#sub01_s3">Redesign</a></li></ul>
+                </nav>
+                <a class="pill" href="https://github.com/minsea1256" target="_blank" rel="noopener">GitHub</a>
+            </header>
+            <div class="stack heads">
+                    <div class="head is-on">
+                        <h2>한잔</h2>
+                        <div class="head_row">
+                            <dl>
+                                <div><dt>작업 기간</dt><dd>2024.06.03 ~ 2024.07.17</dd></div>
+                                <div><dt>작업 인원</dt><dd>4명</dd></div>
+                                <div><dt>참여</dt><dd>기획 100% / 디자인 100%</dd></div>
+                                <div><dt>사용 툴</dt><dd>html/css, JavaScript, mysql, vue3, Laravel, figma, jira, git</dd></div>
+                            </dl>
+                            <p class="links">
+                            <a href="https://112.222.157.156:6425/" target="_blank" rel="noopener">Design <span aria-hidden="true">→</span></a>
+                            <a href="https://invited-eucalyptus-704.notion.site/b291f725a0d64774a9b684b1b0a96bad?pvs=4" target="_blank" rel="noopener">Notion</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="head">
+                        <h2>Pixel Forest</h2>
+                        <div class="head_row">
+                            <dl>
+                                <div><dt>작업 기간</dt><dd>2024.04.03 ~ 2024.04.18</dd></div>
+                                <div><dt>작업 인원</dt><dd>3명</dd></div>
+                                <div><dt>참여</dt><dd>기획 100% / 디자인 100%</dd></div>
+                                <div><dt>사용 툴</dt><dd>html/css, php, mysql, figma, jira, git</dd></div>
+                            </dl>
+                            <p class="links">
+                            <a href="http://112.222.157.156:6421/login.php" target="_blank" rel="noopener">Design <span aria-hidden="true">→</span></a>
+                            <a href="https://www.notion.so/d433f0c21f1442bca83d768837f87539?v=728b4b2894a94eae90f8a1c2d773a893" target="_blank" rel="noopener">Notion</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="head">
+                        <h2>CGV</h2>
+                        <div class="head_row">
+                            <dl>
+                                <div><dt>작업 기간</dt><dd>2024.08.05 ~ 2024.08.16</dd></div>
+                                <div><dt>작업 인원</dt><dd>1명</dd></div>
+                                <div><dt>참여</dt><dd>기획 100% / 디자인 100%</dd></div>
+                                <div><dt>사용 툴</dt><dd>html/css, JavaScript, figma, git</dd></div>
+                            </dl>
+                            <p class="links">
+                            <a href="https://minsea1256.github.io/re-design-cgv/" target="_blank" rel="noopener">Design <span aria-hidden="true">→</span></a>
+                            <a href="https://www.cgv.co.kr/" target="_blank" rel="noopener">Original</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="head">
+                        <h2>산해들</h2>
+                        <div class="head_row">
+                            <dl>
+                                <div><dt>작업 기간</dt><dd>2024.05.14 ~ 2024.05.20</dd></div>
+                                <div><dt>작업 인원</dt><dd>1명</dd></div>
+                                <div><dt>참여</dt><dd>기획 100% / 디자인 100%</dd></div>
+                                <div><dt>사용 툴</dt><dd>html/css, Photoshop, git</dd></div>
+                            </dl>
+                            <p class="links">
+                            <a href="https://minsea1256.github.io/sandeulhae/" target="_blank" rel="noopener">Design <span aria-hidden="true">→</span></a>
+                            <a href="http://www.shdfood.co.kr/" target="_blank" rel="noopener">Original</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="head">
+                        <h2>IBC펜션</h2>
+                        <div class="head_row">
+                            <dl>
+                                <div><dt>작업 기간</dt><dd>2022</dd></div>
+                                <div><dt>작업 인원</dt><dd>1명</dd></div>
+                                <div><dt>참여</dt><dd>기획 100% / 디자인 100%</dd></div>
+                            </dl>
+                            <p class="links">
+                            <a href="https://minsea1256.github.io/sub_main02/" target="_blank" rel="noopener">Design <span aria-hidden="true">→</span></a>
+                            <a href="http://www.w-ibc.com/" target="_blank" rel="noopener">Original</a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="head">
+                        <h2>시각 디자인</h2>
+                        <div class="head_row">
+                            <dl>
+                                <div><dt>작업 기간</dt><dd>2020</dd></div>
+                                <div><dt>작업 인원</dt><dd>1명</dd></div>
+                                <div><dt>참여</dt><dd>기획 100% / 디자인 100%</dd></div>
+                            </dl>
+                            <p class="links">
+                            <a href="https://minsea1256.github.io/sub_main04/" target="_blank" rel="noopener">Design <span aria-hidden="true">→</span></a>
+                            </p>
+                        </div>
+                    </div>
+            </div>
+            <div class="rail">
+                <div class="track" role="group" aria-label="작업 목록">
+                    <button type="button" class="tile hanjan is-on" aria-pressed="true" aria-label="한잔 보기">
+                        <img src="img/redeing06.png" width="1000" height="657" alt="한잔 쇼핑몰의 PC, 노트북, 모바일 화면" draggable="false">
+                    </button>
+                    <button type="button" class="tile pixel" aria-pressed="false" aria-label="Pixel Forest 보기">
+                        <img src="img/redeing05.png" width="1000" height="657" alt="Pixel Forest 투두리스트 화면" draggable="false">
+                    </button>
+                    <button type="button" class="tile cgv" aria-pressed="false" aria-label="CGV 보기">
+                        <img src="img/redeing07.png" width="1000" height="657" alt="CGV 리디자인 PC 화면" draggable="false">
+                    </button>
+                    <button type="button" class="tile sanhaedeul" aria-pressed="false" aria-label="산해들 보기">
+                        <img src="img/redeing01.png" width="1000" height="657" alt="산해들 리뉴얼 PC, 노트북 화면" draggable="false">
+                    </button>
+                    <button type="button" class="tile ibc" aria-pressed="false" aria-label="IBC펜션 보기">
+                        <img src="img/redeing03.png" width="1000" height="657" alt="IBC펜션 PC, 노트북 화면" draggable="false">
+                    </button>
+                    <button type="button" class="tile visual" aria-pressed="false" aria-label="시각 디자인 보기">
+                        <img src="img/redeing04.png" width="1000" height="657" alt="시각 디자인 작업의 PC, 노트북, 모바일 화면" draggable="false">
+                    </button>
+                </div>
+                <span class="drag" aria-hidden="true">DRAG</span>
+            </div>
+            <div class="under">
+                <div class="stack foots" aria-live="polite">
+                    <div class="foot is-on">
+                        <p class="name"><span>01/</span>Mini shopping mall</p>
+                        <p class="desc">전통주를 소개하기 위해 제작한 반응형 미니쇼핑몰입니다. 프로젝트 진행 중의 개인 정리와 한잔에 대한 상세한 설명은 노션에 있습니다. 사이트는 고급 &gt; 안전하지 않음을 클릭하시면 보실 수 있습니다.</p>
+                    </div>
+                    <div class="foot">
+                        <p class="name"><span>02/</span>Todo list</p>
+                        <p class="desc">픽셀 컨셉의 todo list입니다. 노션에는 todo list 회의자료를 정리했습니다.</p>
+                    </div>
+                    <div class="foot">
+                        <p class="name"><span>03/</span>Redesign</p>
+                        <p class="desc">기존 디자인에서 제 스타일로 리디자인을 했습니다.</p>
+                    </div>
+                    <div class="foot">
+                        <p class="name"><span>04/</span>Web redesign</p>
+                        <p class="desc">산해들 웹 사이트 리뉴얼 디자인입니다.</p>
+                    </div>
+                    <div class="foot">
+                        <p class="name"><span>05/</span>Web design</p>
+                        <p class="desc">IBC펜션 웹 사이트 디자인입니다.</p>
+                    </div>
+                    <div class="foot">
+                        <p class="name"><span>06/</span>Visual design</p>
+                        <p class="desc">시각 디자인 작업입니다.</p>
+                    </div>
+                </div>
+                <div class="arrows">
+                    <button type="button" id="prev" aria-label="이전 작업">←</button>
+                    <button type="button" id="next" aria-label="다음 작업">→</button>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <!-- //주석 --------------------------------------------------------------------->
-    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-    <!-- Initialize Swiper -->
-    <script>
-        var swiper = new Swiper(".mySwiper", {
-            spaceBetween: 50,
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-        });
-        var swiper2 = new Swiper(".mySwiper2", {
-            // direction: "vertical",
-            spaceBetween: 50,
-            pagination: {
-                el: ".swiper-pagination",
-                clickable: true,
-            },
-        });
-    </script>
-
+    <script src="js/gallery.js"></script>
 </body>
-
 </html>
