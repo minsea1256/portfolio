@@ -1,120 +1,152 @@
 (function () {
-    var stage = document.querySelector('.works');
-    var track = stage.querySelector('.track');
-    var rail = stage.querySelector('.rail');
-    var drag = stage.querySelector('.drag');
-    var tiles = Array.from(stage.querySelectorAll('.tile'));
-    var heads = Array.from(stage.querySelectorAll('.head'));
-    var foots = Array.from(stage.querySelectorAll('.foot'));
-    var navs = Array.from(stage.querySelectorAll('.bar li a'));
-    var prev = document.getElementById('prev');
-    var next = document.getElementById('next');
-    var REDESIGN = 2; // Redesign 메뉴가 여는 작업 (CGV)
-    var last = tiles.length - 1;
-    var current = 0;
-    var target = -1; // 버튼으로 이동 중인 작업. 직접 스크롤할 때는 -1
-    var timer;
+    function $(id) { return document.getElementById(id); }
+    function make(tag, text) {
+        var el = document.createElement(tag);
+        if (text) el.textContent = text;
+        return el;
+    }
+    function two(n) { return (n < 10 ? '0' : '') + n; }
+
     var calm = matchMedia('(prefers-reduced-motion: reduce)');
+    var shelf = $('web');
+    var dialog = $('detail');
+    var filter = 'All';
+    var opened = 0;
 
-    function maxScroll() { return track.scrollWidth - track.clientWidth; }
+    // 카드와 목록 만들기
+    WORKS.forEach(function (w, i) {
+        var card = make('button');
+        card.type = 'button';
+        card.className = 'card';
+        card.dataset.kind = w.kind;
+        var pic = make('span');
+        pic.className = 'pic';
+        var img = make('img');
+        img.src = w.image;
+        img.alt = '';
+        img.width = img.height = 1000;
+        pic.append(img);
+        var plate = make('span');
+        plate.className = 'plate';
+        plate.append(make('b', w.title), make('span', two(i + 1)), make('i', w.type));
+        card.append(pic, plate);
+        card.addEventListener('click', function () { open(i); });
+        $(w.kind === 'Visual design' ? 'visual' : 'web').append(card);
 
-    function show(i) {
-        current = i;
-        [tiles, heads, foots].forEach(function (list) {
-            list.forEach(function (el, n) { el.classList.toggle('is-on', n === i); });
+        var row = make('li');
+        row.dataset.kind = w.kind;
+        var button = make('button');
+        button.type = 'button';
+        button.append(make('span', two(i + 1)), make('b', w.title), make('i', w.type), make('span', w.date.slice(0, 4)));
+        button.querySelector('i').style.fontStyle = 'normal';
+        button.addEventListener('click', function () { open(i); });
+        row.append(button);
+        $('index').append(row);
+    });
+
+    // 필터
+    ['All'].concat(WORKS.map(function (w) { return w.kind; })).filter(function (k, i, all) {
+        return all.indexOf(k) === i;
+    }).forEach(function (kind) {
+        var count = kind === 'All' ? WORKS.length : WORKS.filter(function (w) { return w.kind === kind; }).length;
+        var li = make('li');
+        var button = make('button');
+        button.type = 'button';
+        button.dataset.filter = kind;
+        button.append(make('span', kind), make('span', String(count)));
+        button.addEventListener('click', function () {
+            apply(kind);
+            var top = document.querySelector('.page').getBoundingClientRect().top;
+            if (top < 0) window.scrollBy({ top: top, behavior: 'auto' });
         });
-        tiles.forEach(function (el, n) { el.setAttribute('aria-pressed', n === i); });
-        prev.disabled = i === 0;
-        next.disabled = i === last;
-        navs.forEach(function (a) {
-            var on = a.hash === (i < REDESIGN ? '#sub01_s2' : '#sub01_s3');
-            if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+        li.append(button);
+        $('filter').append(li);
+    });
+
+    function apply(kind) {
+        filter = kind;
+        document.querySelectorAll('[data-filter]').forEach(function (b) {
+            b.setAttribute('aria-pressed', b.dataset.filter === kind);
+        });
+        document.querySelectorAll('[data-kind]').forEach(function (el) {
+            el.hidden = kind !== 'All' && el.dataset.kind !== kind;
+        });
+        document.querySelectorAll('[data-kinds]').forEach(function (el) {
+            el.hidden = kind !== 'All' && el.dataset.kinds.split(',').indexOf(kind) < 0;
+        });
+        shelf.scrollLeft = 0;
+        arrows();
+    }
+
+    // 가로 목록 화살표
+    function arrows() {
+        var max = shelf.scrollWidth - shelf.clientWidth;
+        $('prev').disabled = shelf.scrollLeft < 4;
+        $('next').disabled = shelf.scrollLeft > max - 4;
+        document.querySelector('.arrows').hidden = max < 4;
+    }
+    function move(step) {
+        var card = shelf.querySelector('.card:not([hidden])');
+        shelf.scrollBy({ left: step * (card.offsetWidth + 12), behavior: calm.matches ? 'auto' : 'smooth' });
+    }
+    $('prev').addEventListener('click', function () { move(-1); });
+    $('next').addEventListener('click', function () { move(1); });
+    shelf.addEventListener('scroll', arrows, { passive: true });
+    window.addEventListener('resize', arrows);
+
+    // 상세 창
+    function visible() {
+        return WORKS.map(function (w, i) { return i; }).filter(function (i) {
+            return filter === 'All' || WORKS[i].kind === filter;
         });
     }
-
-    function release() {
-        clearTimeout(timer);
-        timer = setTimeout(function () { target = -1; }, 160);
+    function open(i) {
+        var w = WORKS[i];
+        opened = i;
+        $('detail_no').textContent = two(i + 1) + ' / ' + two(WORKS.length);
+        $('detail_title').textContent = w.title;
+        $('detail_type').textContent = w.type;
+        $('detail_desc').textContent = w.text;
+        $('detail_img').src = w.detail || w.image;
+        $('detail_img').alt = w.title + ' 작업 이미지';
+        $('detail_img').parentNode.classList.toggle('is-mock', !!w.detail);
+        $('detail_info').replaceChildren.apply($('detail_info'), [
+            ['작업 기간', w.date], ['작업 인원', w.people], ['참여', w.role], ['사용 툴', w.tool]
+        ].filter(function (r) { return r[1]; }).map(function (r) {
+            var div = make('div');
+            div.append(make('dt', r[0]), make('dd', r[1]));
+            return div;
+        }));
+        $('detail_links').replaceChildren.apply($('detail_links'), w.links.map(function (l) {
+            var a = make('a', l[0]);
+            a.href = l[1];
+            a.target = '_blank';
+            a.rel = 'noopener';
+            return a;
+        }));
+        if (!dialog.open) dialog.showModal();
+        dialog.scrollTop = 0;
     }
-
-    function go(i) {
-        i = Math.max(0, Math.min(last, i));
-        show(i);
-        target = i;
-        track.scrollTo({ left: maxScroll() * i / last, behavior: calm.matches ? 'auto' : 'smooth' });
-        release();
+    function turn(step) {
+        var list = visible();
+        open(list[(list.indexOf(opened) + step + list.length) % list.length]);
     }
-
-    // 직접 밀면 스크롤 위치에 맞는 작업이 선택됨
-    track.addEventListener('scroll', function () {
-        if (target > -1) { release(); return; }
-        var i = Math.round(track.scrollLeft / (maxScroll() || 1) * last);
-        i = Math.max(0, Math.min(last, i));
-        if (i !== current) show(i);
-    }, { passive: true });
-
-    // 마우스로 끌기 (터치는 브라우저 기본 스크롤 사용)
-    var startX = 0, startLeft = 0, down = false, moved = false;
-
-    track.addEventListener('pointerdown', function (e) {
-        moved = false;
-        if (e.pointerType !== 'mouse') { target = -1; return; }
-        if (e.button !== 0) return;
-        down = true;
-        startX = e.clientX;
-        startLeft = track.scrollLeft;
-    });
-    window.addEventListener('pointermove', function (e) {
-        if (!down) return;
-        var dx = e.clientX - startX;
-        if (!moved && Math.abs(dx) < 6) return;
-        moved = true;
-        target = -1;
-        track.classList.add('is-dragging');
-        track.scrollLeft = startLeft - dx;
-    });
-    function end() { down = false; track.classList.remove('is-dragging'); }
-    window.addEventListener('pointerup', end);
-    window.addEventListener('pointercancel', end);
-
-    tiles.forEach(function (tile, i) {
-        tile.addEventListener('click', function () { if (!moved) go(i); });
-    });
-    prev.addEventListener('click', function () { go(current - 1); });
-    next.addEventListener('click', function () { go(current + 1); });
-    track.addEventListener('keydown', function (e) {
-        var step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-        if (!step) return;
-        e.preventDefault();
-        go(current + step);
-        tiles[current].focus({ preventScroll: true });
+    $('detail_prev').addEventListener('click', function () { turn(-1); });
+    $('detail_next').addEventListener('click', function () { turn(1); });
+    $('detail_close').addEventListener('click', function () { dialog.close(); });
+    dialog.addEventListener('click', function (e) { if (e.target === dialog) dialog.close(); });
+    dialog.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') turn(-1);
+        if (e.key === 'ArrowRight') turn(1);
     });
 
-    // DRAG 표시가 마우스를 따라다님
-    rail.addEventListener('pointermove', function (e) {
-        if (e.pointerType !== 'mouse') return;
-        var r = rail.getBoundingClientRect();
-        drag.style.left = e.clientX - r.left + 'px';
-        drag.style.top = e.clientY - r.top + 'px';
-    });
-    rail.addEventListener('pointerleave', function () { drag.style.left = drag.style.top = ''; });
-
-    // 기존 주소(#sub01_s2, #sub01_s3)도 그대로 동작
-    function route(hash) {
-        if (hash === '#sub01_s2') go(0);
-        if (hash === '#sub01_s3') go(REDESIGN);
+    // 예전 주소 #sub01_s3 은 리디자인 작업을 보여줌
+    function route() {
+        if (location.hash !== '#sub01_s3') return;
+        apply('Redesign');
+        $('sub01_s2').scrollIntoView();
     }
-    document.addEventListener('click', function (e) {
-        var a = e.target.closest('a[href^="#"]');
-        if (a) route(a.hash);
-    });
-    window.addEventListener('hashchange', function () { route(location.hash); });
-    window.addEventListener('resize', function () {
-        target = current;
-        track.scrollTo({ left: maxScroll() * current / last, behavior: 'auto' });
-        release();
-    });
-
-    show(0);
-    route(location.hash);
+    window.addEventListener('hashchange', route);
+    apply('All');
+    route();
 })();
