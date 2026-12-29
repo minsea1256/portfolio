@@ -22,7 +22,8 @@
         var img = make('img');
         img.src = w.image;
         img.alt = '';
-        img.width = img.height = 1000;
+        img.width = 1400;
+        img.height = 1094;
         pic.append(img);
         var plate = make('span');
         plate.className = 'plate';
@@ -85,7 +86,7 @@
         $('detail_title').textContent = w.title;
         $('detail_type').textContent = w.type;
         $('detail_desc').textContent = w.text;
-        $('detail_img').src = w.detail || w.image;
+        $('detail_img').src = w.image;
         $('detail_img').alt = w.title + ' 홈페이지 메인 화면';
         $('detail_info').replaceChildren.apply($('detail_info'), [
             ['주요 화면', w.pages], ['작업 기간', w.date], ['작업 인원', w.people], ['참여', w.role], ['사용 툴', w.tool]
