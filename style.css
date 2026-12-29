@@ -42,14 +42,13 @@ h2 { font: 400 clamp(24px, 2vw, 32px)/1.2 var(--serif); letter-spacing: -0.01em;
 .top :focus-visible { outline-color: var(--yellow); }
 .line {
     display: grid;
-    grid-template-columns: 200px 1fr 1fr auto;
+    grid-template-columns: 200px 1fr auto;
     gap: 0 24px;
     align-items: center;
     min-height: 56px;
     border-bottom: 1px solid rgb(245 239 198 / .45);
     font: 400 14px/1.4 var(--mono);
 }
-.line img { width: 40px; height: auto; filter: invert(1); }
 .git { display: flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
 h1 { padding: clamp(14px, 1.6vw, 28px) 0 0; }
 h1 svg { width: 100%; height: auto; margin-bottom: -1.4vw; overflow: visible; }
@@ -173,7 +172,7 @@ dt { color: var(--soft); }
 
 /* 태블릿 이하: 필터가 위쪽 가로 줄로 -------------------------------------------- */
 @media (max-width: 1024px) {
-    .line { grid-template-columns: auto 1fr auto; }
+    .line { grid-template-columns: 1fr auto; }
     .line p + p { display: none; }
     .page { display: block; padding: 0 0 32px; }
     .side { z-index: 2; padding: 10px 0; background: var(--page); border-bottom: 1px solid var(--ink); }
