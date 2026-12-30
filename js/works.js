@@ -41,7 +41,7 @@ var WORKS = [
         date: '2022', people: '1명', role: '기획 100% / 디자인 100%',
         text: '자연에서 쉴 수 있는 컨셉으로 만든 IBC펜션 웹 사이트 디자인입니다. 심플, 깔끔, 통일성을 키워드로 잡고 파란색을 포인트로 썼습니다. 예약하기 쉽도록 메인 사진 바로 아래에 예약 칸을 두었습니다.',
         pages: '메인과 예약, 객실, 펜션 소개, 주변 여행지, 공지사항',
-        links: [['Design', 'https://minsea1256.github.io/sub_main02/'], ['Original', 'http://www.w-ibc.com/']]
+        links: [['Design', 'https://minsea1256.github.io/portfolio/ibc-pension/'], ['Original', 'http://www.w-ibc.com/']]
     },
     {
         title: '조각보', type: 'Block puzzle game', kind: 'Game', image: 'img/main_jogakbo.jpg', back: '#d3c39f',

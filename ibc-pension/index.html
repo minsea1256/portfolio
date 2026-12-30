@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBC펜션</title>
+<meta name="description" content="자연에서 자연으로, IBC펜션">
+<link rel="icon" href="img/logo-eng.png">
+<link rel="stylesheet" href="css/pretendard.css">
+<link rel="stylesheet" href="css/swiper-bundle.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="top">
+  <div class="header-top">
+    <p class="tel">예약문의 <a href="tel:010-1234-5678">010-1234-5678</a></p>
+    <a class="logo" href="#top"><img src="img/logo-eng.png" width="122" height="113" alt="IBC펜션 홈"></a>
+    <div class="util">
+      <a class="util-notice" href="#notice">공지사항</a>
+      <a class="pill" href="#reservation"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.500 4h15v13.500h-15zM2.500 7h15M6 1.500V4M14 1.500V4M6.500 12l2.500 2.500 4.500-5"/></svg>RESERVATION</a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="nav" id="nav" aria-label="주요 메뉴">
+    <ul><li><a href="#intro">INTRODUCTION</a></li><li><a href="#rooms">ROOMS</a></li><li><a href="#special">SPECIAL</a></li><li><a href="#tour">TOUR</a></li><li><a href="#reservation">RESERVATION</a></li><li><a href="#notice">COMMUNITY</a></li></ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero swiper" aria-label="IBC펜션 메인 이미지">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="img/hero.jpg" alt="안개 낀 산과 초록 언덕" width="1920" height="980">
+        <div class="hero-txt"><h1 class="hero-tit">자연에서 자연으로 <span>IBC 펜션</span></h1><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.<br class="pc"> Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p></div></div>
+      <div class="swiper-slide"><img src="img/hero02.jpg" alt="풍차가 있는 언덕" width="1920" height="980">
+        <div class="hero-txt"><p class="hero-tit">자연에서 자연으로 <span>IBC 펜션</span></p><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.<br class="pc"> Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p></div></div>
+      <div class="swiper-slide"><img src="img/hero03.jpg" alt="안개 속 숲과 언덕" width="1920" height="980">
+        <div class="hero-txt"><p class="hero-tit">자연에서 자연으로 <span>IBC 펜션</span></p><p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.<br class="pc"> Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p></div></div>
+    </div>
+    <div class="hero-dots dots"></div>
+  </section>
+
+  <form class="reserve" id="reservation" novalidate>
+    <div class="reserve-in">
+      <label class="field"><span>체크인 이름</span><input name="name" type="text" autocomplete="off" placeholder="이름을 입력해주세요" required></label>
+      <label class="field"><span>연락처</span><input name="tel" type="tel" autocomplete="off" placeholder="010-1234-5678" required></label>
+      <label class="field"><span>객실이름</span><span class="sel"><select name="room" class="empty" required><option value="">객실이름을 선택</option><option>로즈</option><option>백합</option><option>대나무</option><option>편백나무</option><option>바다</option></select></span></label>
+      <div class="field date"><span id="date-l">체크인&amp;체크아웃</span><button type="button" class="date-btn empty" aria-labelledby="date-l date-v" aria-expanded="false"><span id="date-v">일정을 선택해주세요</span></button><div class="cal" hidden></div></div>
+      <label class="field num"><span>객실수</span><span class="sel"><select name="count"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500l5 5 5-5"/></svg></span></label><label class="field num"><span>성인</span><span class="sel"><select name="adult"><option selected>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500l5 5 5-5"/></svg></span></label><label class="field num"><span>어린이</span><span class="sel"><select name="child"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select><svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.500l5 5 5-5"/></svg></span></label>
+      <button class="submit" type="submit">예약</button>
+    </div>
+    <p class="reserve-msg" role="status"></p>
+  </form>
+
+  <section class="rooms" id="rooms">
+    <div class="head"><h2>ROOMS</h2><p>IBC펜션 객실을 소개합니다.</p></div>
+    <div class="room-grid">
+      <a class="room r01" href="#reservation" data-room="로즈"><img src="img/room01.jpg" alt="로즈 객실" loading="lazy"><span>01 로즈</span></a>
+      <a class="room r02" href="#reservation" data-room="백합"><img src="img/room02.jpg" alt="백합 객실" loading="lazy"><span>02 백합</span></a>
+      <a class="room r03" href="#reservation" data-room="대나무"><img src="img/room03.jpg" alt="대나무 객실" loading="lazy"><span>03 대나무</span></a>
+      <a class="room r04" href="#reservation" data-room="편백나무"><img src="img/room04.jpg" alt="편백나무 객실" loading="lazy"><span>04 편백나무</span></a>
+      <a class="room r05" href="#reservation" data-room="바다"><img src="img/room05.jpg" alt="바다 객실" loading="lazy"><span>05 바다</span></a>
+    </div>
+  </section>
+
+  <section class="intro" id="intro">
+    <div class="intro-img"><img src="img/pension.jpg" alt="풍차가 보이는 IBC펜션 주변 언덕" loading="lazy"></div>
+    <div class="intro-txt">
+      <div class="head"><h2>IBC펜션 PENSION</h2><p>자연 속 몸과 마음의 건강을 유지하며 여유로운 휴식을 즐길 수 있습니다.</p></div>
+      <ul class="info">
+        <li><a href="#rooms"><h3>IBC펜션소개</h3><p>펜션에서 최적화된 PRO #3<br>언제든지 연락부탁드립니다.</p><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 42V8h24v34M6 8h30M9 42h30M17 42v-9h8v9"/><path d="M14 14h4v5h-4zM21 14h4v5h-4zM28 14h2M14 23h4v5h-4zM21 23h4v5h-4zM28 19h2M28 23h2M28 28h2"/><path d="M35 14h6v16h-6zM38 18v8M37 34v8"/></svg><span>자세히 보기 &nbsp;&gt;</span></a></li>
+        <li><a href="#rooms"><h3>객실정보</h3><p>체크아웃 후 상시 소독<br>침구류 교체 및 진드기소독품 사용</p><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M2 40V8h6v20M2 40h4v-4h36v4h4V26a3 3 0 00-3-3H8M2 30h44"/></svg><span>자세히 보기 &nbsp;&gt;</span></a></li>
+        <li id="special"><a href="#tour"><h3>스페셜</h3><p>특별한 서비스로 여행의 편리함과<br>즐거움을 드리겠습니다.</p><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l5.8 12.6 13.7 1.7-10.1 9.5 2.6 13.6L24 35.7l-12 6.7 2.6-13.6L4.500 19.300l13.700-1.700z"/></svg><span>자세히 보기 &nbsp;&gt;</span></a></li>
+        <li><a href="#tour"><h3>주변여행지</h3><p>당신의 여행에 멋진 추억을<br>선물합니다.</p><svg class="ico sm" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 13h36a2 2 0 012 2v23a2 2 0 01-2 2H6a2 2 0 01-2-2V15a2 2 0 012-2zM9 13V9h8v4M4 21h14"/><circle cx="29" cy="27" r="9"/><circle cx="29" cy="27" r="4.500" fill="currentColor" stroke="none"/><path d="M9 17h4"/></svg><span>자세히 보기 &nbsp;&gt;</span></a></li>
+        <li><a href="#contact"><h3>질문과 답변</h3><p>궁금하신 점은 언제든지<br>문의주세요.</p><svg class="ico sm" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8c10.500 0 19 6.800 19 15.500S34.500 39 24 39c-2.400 0-4.700-.4-6.800-1L8 42l2.500-7.500C7 31.700 5 27.800 5 23.500 5 14.800 13.500 8 24 8z"/><g fill="currentColor" stroke="none"><circle cx="16" cy="23.500" r="2"/><circle cx="24" cy="23.500" r="2"/><circle cx="32" cy="23.500" r="2"/></g></svg><span>자세히 보기 &nbsp;&gt;</span></a></li>
+        <li><a href="#reservation"><h3>온라인예약</h3><p>간편하게 온라인으로<br>예약하세요.</p><svg class="ico sm" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><ellipse cx="24" cy="24" rx="8.500" ry="18"/><path d="M24 6v36M6 24h36M9 14.500h30M9 33.500h30"/></svg><span>자세히 보기 &nbsp;&gt;</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="tour" id="tour">
+    <div class="head"><h2>TOUR</h2><p>IBC펜션에서 추천드리는 주변여행지를 소개합니다.</p></div>
+    <div class="wrap"><div class="tour-sw swiper"><div class="swiper-wrapper">
+      <article class="swiper-slide card"><img src="img/tour01.jpg" alt="한옥마을" loading="lazy"><h3>한옥마을</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+      <article class="swiper-slide card"><img src="img/tour02.jpg" alt="oo해수욕장" loading="lazy"><h3>oo해수욕장</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+      <article class="swiper-slide card"><img src="img/tour03.jpg" alt="메타세콰이어길" loading="lazy"><h3>메타세콰이어길</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+      <article class="swiper-slide card"><img src="img/pension.jpg" alt="풍차언덕" loading="lazy"><h3>풍차언덕</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+      <article class="swiper-slide card"><img src="img/hero.jpg" alt="안개마을" loading="lazy"><h3>안개마을</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+    </div></div><div class="tour-dots dots"></div></div>
+  </section>
+
+  <section class="notice" id="notice">
+    <div class="wrap">
+      <div class="notice-head"><h2>NOTICE</h2><p>새로운 소식을 알려드립니다.</p><div class="arrows"><button type="button" class="prev" aria-label="이전 소식">&lt;</button><button type="button" class="next" aria-label="다음 소식">&gt;</button></div></div>
+      <div class="notice-sw swiper"><div class="swiper-wrapper">
+        <article class="swiper-slide post"><h3>공지사항 글쓰기공지사항 글쓰기공지사항 글쓰기</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+        <article class="swiper-slide post"><h3>공지사항 테스트공지사항 테스트<br class="pc">공지사항 테스트</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+        <article class="swiper-slide post"><h3>IBC펜션테마 새롭게 출시되었습니다.</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+        <article class="swiper-slide post"><h3>공지사항 글쓰기</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+        <article class="swiper-slide post"><h3>공지사항 테스트</h3><p>세상의 어떤 술에도 나는 더 이상 취하지 않는다.<br>당신이 부어준 그 술에 나는 이미 취해 ···</p><a class="btn" href="#reservation">GO TO OFFERS</a></article>
+      </div></div>
+    </div>
+  </section>
+
+  <section class="tiles" aria-label="바로가기">
+    <a href="#intro"><img src="img/tile01.jpg" alt=""><strong>펜션소개</strong><span>자세히보기 &gt;</span></a>
+    <a href="#rooms" class="dim"><img src="img/room03.jpg" alt=""><strong>객실정보</strong><span>자세히보기 &gt;</span></a>
+    <a href="#contact"><img src="img/tile03.jpg" alt=""><strong>오시는 길</strong><span>자세히보기 &gt;</span></a>
+  </section>
+</main>
+
+<footer class="footer" id="contact">
+  <div class="footer-in">
+    <ul class="policy"><li>개인정보처리방침</li><li>이용약관</li><li><a href="#notice">공지사항</a></li></ul>
+    <img class="flogo" src="img/logo-group.png" width="132" height="129" alt="IBC Group International Business Company">
+    <div class="finfo">
+      <address><p><span>IBC 펜션</span><span>대표자 김광민</span><span>사업자등록번호 123-45-6789</span><span>서울시 강남구 선릉로 157길 22 4F</span><span>고객센터 1234-5678</span></p><p><span>개인정보책임관리자 김광민</span><span>이메일 email@email.com</span></p></address>
+      <div class="cs"><p class="cs-tel">예약문의<a href="tel:010-1234-5678">010-1234-5678</a></p><p class="cs-time">평일 09:30 - 21:00<br>휴일 09:30 - 21:00<br>(365일 예약문의가능)</p></div>
+    </div>
+  </div>
+</footer>
+<script src="js/swiper-bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
