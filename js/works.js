@@ -14,8 +14,9 @@ var WORKS = [
     },
     {
         title: '레더랑', type: 'Cafe24 shopping mall', kind: 'Shopping mall', image: 'img/main_leatherrang.jpg',
-        date: '', tool: 'Cafe24',
-        text: '가죽 원단과 도구, 부자재를 파는 가죽공예 쇼핑몰입니다. 구매한 카페24 스킨을 바탕으로 화면을 고치고 필요한 부분을 추가했습니다.',
+        date: '2025.08 ~', people: '1명', tool: 'Cafe24, CSS',
+        text: '가죽 원단과 도구, 부자재를 파는 가죽공예 쇼핑몰의 리뉴얼 작업입니다. 구매한 카페24 스킨을 바탕으로 리뉴얼을 주도했습니다. 글과 이미지를 교체하고 레이아웃과 CSS를 다듬었으며, 잘못 연결된 링크와 버그를 고쳤습니다. 로그인, 공지사항, 상품 리스트 페이지를 크게 수정하고 혜택과 기획전 페이지를 새로 만들었습니다.',
+        pages: '메인, 로그인, 공지사항, 상품 리스트, 혜택, 기획전',
         links: [['Site', 'https://leatherrang.com/']]
     },
     {
