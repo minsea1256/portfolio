@@ -1,6 +1,6 @@
 // 작업 목록. 작업을 추가하려면 { } 묶음을 하나 복사해 내용을 바꾸면 화면, 필터, 목록에 자동으로 나옵니다.
 // 순서는 작업 시작일이 최신인 것부터입니다. 번호도 이 순서를 따라 붙습니다.
-// kind: Project / Redesign / Web design / Game
+// kind: Project / Redesign / Web design / Game / Shopping mall
 // image: 홈페이지 메인 화면. 썸네일과 상세 창에 같이 씁니다(가로 1400, 세로 1094 비율).
 // back: 상세 창에서 이미지를 자르지 않고 다 보여줄 때 남는 자리에 칠할 색(없어도 됨)
 // text: 설명, pages: 주요 화면
@@ -11,6 +11,12 @@ var WORKS = [
         text: '조각을 놓아 줄을 채우는 블록 퍼즐 게임입니다. 양피지색 바탕에 코발트색 판과 감색 버튼을 쓰고, 블록에 표정을 넣었습니다. 매주 바뀌는 30단계 모험을 깨거나 혼자 점수를 쌓을 수 있고, 친구와 같은 조각을 받아 3분 동안 1:1로 겨룰 수도 있습니다. 코인을 모아 배경과 블록 모양을 바꾸고, 폰에 앱처럼 추가할 수 있습니다.',
         pages: '첫 화면, 모험 지도, 혼자 하기, 1:1 초대 대결, 기록 대결, 리워드',
         links: [['Play', 'https://minseo0-0.github.io/jogakbo/']]
+    },
+    {
+        title: '레더랑', type: 'Cafe24 shopping mall', kind: 'Shopping mall', image: 'img/main_leatherrang.jpg',
+        date: '', tool: 'Cafe24',
+        text: '가죽 원단과 도구, 부자재를 파는 가죽공예 쇼핑몰입니다. 구매한 카페24 스킨을 바탕으로 화면을 고치고 필요한 부분을 추가했습니다.',
+        links: [['Site', 'https://leatherrang.com/']]
     },
     {
         title: 'CGV', type: 'Redesign', kind: 'Redesign', image: 'img/main_cgv.jpg',
