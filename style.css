@@ -85,10 +85,10 @@ main > section + section { border-top: 1px solid var(--rule); }
 .title { display: flex; justify-content: space-between; align-items: center; min-height: 44px; margin-bottom: 12px; padding-right: var(--pad); }
 
 /* 작업 카드 -------------------------------------------------------------- */
-/* 위에 3개, 아래에 2개. 필터로 고르면 한 줄에 2개 */
+/* 한 줄에 3개, 5개일 때는 아래 줄 2개를 넓게. 필터로 고르면 한 줄에 2개 */
 .grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; padding-right: var(--pad); }
 .grid .card { grid-column: span 2; }
-.grid .card:nth-child(n+4), .is-few .card { grid-column: span 3; }
+.grid .card:nth-child(4):nth-last-child(2), .grid .card:nth-child(5):last-child, .is-few .card { grid-column: span 3; }
 
 .card { display: block; background: var(--plate); border-radius: 4px; overflow: hidden; }
 .card:focus-visible { outline-offset: -3px; }
@@ -187,7 +187,7 @@ dt { color: var(--soft); }
     main > section { padding-top: 16px; padding-bottom: 28px; }
     .grid { gap: 8px; }
     .grid .card { grid-column: span 3; }
-    .grid .card:first-child { grid-column: 1 / -1; }
+    .grid .card:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
     .grid .plate { padding: 8px 10px 10px; }
     .grid .plate b { font-size: 17px; }
     .grid .plate i { font-size: 15px; grid-column: 1 / -1; }

@@ -87,6 +87,9 @@
         $('detail_type').textContent = w.type;
         $('detail_desc').textContent = w.text;
         $('detail_img').src = w.image;
+        $('detail_img').style.objectFit = w.back ? 'contain' : '';
+        $('detail_img').style.objectPosition = w.back ? 'center' : '';
+        $('detail_img').parentNode.style.background = w.back || '';
         $('detail_img').alt = w.title + ' 홈페이지 메인 화면';
         $('detail_info').replaceChildren.apply($('detail_info'), [
             ['주요 화면', w.pages], ['작업 기간', w.date], ['작업 인원', w.people], ['참여', w.role], ['사용 툴', w.tool]
